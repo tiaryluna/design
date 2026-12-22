@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="g">
+      <stop stop-color="#ff520c" />
+      <stop offset="1" stop-color="#700f0b" />
+    </linearGradient>
+  </defs>
+  <g id="fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect x="0" y="0" width="1920" height="1080" rx="0" fill="#180405" />
+  </g>
+  <g id="elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <rect x="960" y="0" width="960" height="1080" rx="0" fill="#fab803" />
+    <rect x="0" y="0" width="1920" height="230" rx="0" fill="black" />
+  </g>
+  <g id="tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="960" y="156" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="107" font-weight="700">[Comparação]</text>
+    <text x="480" y="465" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="88" font-weight="700">[Opção]</text>
+    <text x="480" y="655" fill="white" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Critério]</text>
+    <text x="480" y="805" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="74" font-weight="700">[Valor]</text>
+    <text x="1440" y="465" fill="#180405" text-anchor="middle" font-family="Barlow Condensed" font-size="88" font-weight="700">[Opção]</text>
+    <text x="1440" y="655" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Critério]</text>
+    <text x="1440" y="805" fill="#180405" text-anchor="middle" font-family="Barlow Condensed" font-size="74" font-weight="700">[Valor]</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="g">
+      <stop stop-color="#ff520c" />
+      <stop offset="1" stop-color="#700f0b" />
+    </linearGradient>
+  </defs>
+  <g id="fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect x="0" y="0" width="1920" height="1080" rx="0" fill="white" />
+  </g>
+  <g id="elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <rect x="130" y="190" width="630" height="700" rx="315" fill="#ffd0c4" />
+  </g>
+  <g id="tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="445" y="570" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Recorte]</text>
+    <text x="1320" y="390" fill="#c8140c" text-anchor="middle" font-family="Barlow Condensed" font-size="112" font-weight="700">[Situação]</text>
+    <text x="1320" y="570" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Orientação]</text>
+    <text x="1320" y="700" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Benefício]</text>
+  </g>
+</svg>

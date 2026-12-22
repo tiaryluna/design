@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     viewBox="0 0 1920 1080" width="1920" height="1080"
+     data-carousel-format="16:9"
+     data-carousel-page="8"
+     data-carousel-total="8"
+     data-carousel-type="H"
+     data-carousel-title="Encerramento e Checklist"
+     data-carousel-theme="escuro">
+  <title>C08 — Encerramento e Checklist</title>
+  <defs>
+    <linearGradient id="bg-quente" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B9060E"/>
+      <stop offset="100%" stop-color="#EC410A"/>
+    </linearGradient>
+    <linearGradient id="bg-vinho" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180405"/>
+      <stop offset="100%" stop-color="#2D0A0C"/>
+    </linearGradient>
+  </defs>
+  <g id="layer-fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect width="1920" height="1080" fill="url(#bg-vinho)"/>
+    <g opacity="0.85" data-carousel-role="art-continuity">
+      <path d="M 0 1018 L 92 1038 L 176 1056 L 260 1070 L 312 1080 L 0 1080 Z" fill="#FF6200"/>
+      <path d="M 0 1034 L 78 1052 L 164 1066 L 238 1080 L 0 1080 Z" fill="#C8140C"/>
+    </g>
+  </g>
+  <g id="layer-elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <g data-carousel-role="pagination" data-x="96" data-y="64" data-page="08/08">
+      <rect x="96" y="64" width="112" height="44" rx="22" fill="#FAB803"/>
+    </g>
+    <g data-carousel-role="progress" data-x="1482" data-x-end="1824" data-y="82" data-mode="segmented" data-page="8" data-total="8">
+      <rect x="1482" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1526" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1570" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1614" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1658" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1702" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1746" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1790" y="82" width="34" height="8" rx="4" fill="#FAB803" fill-opacity="1"/>
+    </g>
+    <rect x="96" y="256" width="1728" height="210" rx="22" fill="#FBF2DF"/>
+    <rect x="96" y="500" width="1728" height="260" rx="22" fill="url(#bg-quente)"/>
+    <rect x="96" y="794" width="1728" height="176" rx="22" fill="#2A0B0D" stroke="#FAB803" stroke-width="2.5"/>
+  </g>
+  <g id="layer-tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="152" y="94" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="27" fill="#180405" letter-spacing="1.4" data-carousel-role="page-number">08/08</text>
+    <text x="228" y="94" font-family="Roboto" font-weight="700" font-size="22" fill="#FAB803" letter-spacing="2.0" data-carousel-role="section-label">AÇÃO OBRIGATÓRIA • ENCERRAMENTO</text>
+    <text x="96" y="198" font-family="Barlow Condensed" font-weight="700" font-size="94" fill="#FFFFFF">[TÍTULO COMPLETO DE ENCERRAMENTO]</text>
+    <text x="140" y="346" font-family="Roboto" font-weight="400" font-size="28" fill="#180405">[Síntese da regra ou checklist final]</text>
+    <text x="140" y="616" font-family="Barlow Condensed" font-weight="700" font-size="44" fill="#FFFFFF">[CAMINHO OU AÇÃO OBRIGATÓRIA FINAL]</text>
+    <text x="140" y="896" font-family="Roboto" font-weight="700" font-size="28" fill="#FAB803">[Resultado esperado para o cliente / operação]</text>
+  </g>
+</svg>

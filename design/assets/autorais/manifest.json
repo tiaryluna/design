@@ -1,0 +1,94 @@
+{
+  "autoria": "Victor Terra, conforme declaração do autor",
+  "origem": "Google Drive • Design/Elementos",
+  "itens": [
+    {
+      "arquivo": "formas/circulos-rosa.svg",
+      "sha256": "e9288bb0e33cddc44b158a4f921771266a76017ecc2e16ca8673d98e32cf35a2"
+    },
+    {
+      "arquivo": "formas/selo-turquesa.png",
+      "sha256": "f61bf6a8b0866365613050ede7d74a78b3f71da75c4326b0403730022049520b"
+    },
+    {
+      "arquivo": "formas/arco-rosa.png",
+      "sha256": "3bcdc81d5120156570b5c1b985fbbcf569d58838a3016818f5b48224ed9ea7ad"
+    },
+    {
+      "arquivo": "formas/explosao-vermelha.svg",
+      "sha256": "38920ac1cc2c3f1ed57fc05942f2c32fad9a0daa5ed9a5351ffc643cfe8398d9"
+    },
+    {
+      "arquivo": "formas/onda-turquesa.png",
+      "sha256": "cfb8a7de1125c5cecb793d3c00a5a43b31bbcf5d29e78eae2ca9df8563cbff6f"
+    },
+    {
+      "arquivo": "tracos/curva-oliva.svg",
+      "sha256": "f24527ec649dcb30c1cb45765ce5ab0867e3b25abd111d3e0c03514f48579a80"
+    },
+    {
+      "arquivo": "tracos/laco-coral.svg",
+      "sha256": "2b48209208814b65178480d71baf6229b86f96902af35769c749c4c20f644666"
+    },
+    {
+      "arquivo": "tracos/onda-azul.png",
+      "sha256": "1d1e0aa928d80aceaac72f51597908baf227dc9f35ea2fc229ee697522fb2d03"
+    },
+    {
+      "arquivo": "ilustracoes/bussola.png",
+      "sha256": "84faffb638ee1cc032ae91529fa232edb6f75dca33848dafdec26887f5c41138"
+    },
+    {
+      "arquivo": "formas/brilho-dourado.svg",
+      "sha256": "cb61100f319c54de63bf53bec82cec1ae5d654ebd82df66401d89c6bc9196464"
+    },
+    {
+      "arquivo": "referencias/arco-iris.jpeg",
+      "sha256": "269b67479b36bf37da2068e5efe706f738d07cde247c8297b39c7a928271f435"
+    },
+    {
+      "arquivo": "referencias/flores.jpeg",
+      "sha256": "935a015f3b5c78b0ee75bff7ca582c47432d5e7beeafbd29f1cd9c5ea7a7b1b4"
+    },
+    {
+      "arquivo": "referencias/grupo.jpeg",
+      "sha256": "8b9f3853218de4406a23b08cbf00b8dae910289932768c8374f99a1960f9edc0"
+    },
+    {
+      "arquivo": "referencias/retrato.jpeg",
+      "sha256": "868c608dc6df98195a52904b00687678034a7fc562e79c53254b6b8fbc732942"
+    },
+    {
+      "arquivo": "referencias/equipe.jpeg",
+      "sha256": "cbb3b334358dc6e0859ab9bc8529c2570a93df34e63265d3678029e0810d9ad8"
+    },
+    {
+      "arquivo": "referencias/icones.jpeg",
+      "sha256": "09178276bcf6f784c82eadafb35c8097629721c2972fc5731a97eb08b72b3a22"
+    },
+    {
+      "arquivo": "referencias/movimento.jpeg",
+      "sha256": "dfd0504014a0cb92c26621acb096098a8a0c22225a2bbf585784842f25ff751a"
+    },
+    {
+      "arquivo": "referencias/padrao.jpeg",
+      "sha256": "bceaf68b325170573d0aba47ad5d27a78c205ee58116379baf82142a0fc9802a"
+    },
+    {
+      "arquivo": "referencias/natal.jpeg",
+      "sha256": "9c507d0c22d4098e534a8b8b0524c29bd73066b47ba8b1f286c684d71d90203c"
+    },
+    {
+      "arquivo": "referencias/estrela-3d.svg",
+      "sha256": "aa935d3c1bf2d64159e8e060cc84751dae4cf2e1ec512b7fe97a737caa6c3fe4"
+    },
+    {
+      "arquivo": "fundos/grao-multicolor.png",
+      "sha256": "4726048eefe0c4bf57d953fe529d7bd532db606c6746cb247e64b4b3d65b25a2"
+    },
+    {
+      "arquivo": "fundos/onda-neon.pdf",
+      "sha256": "36a9581f81f118f40eccb882606cef5fd224d877dfb93076a4dff303d8ffb475"
+    }
+  ]
+}

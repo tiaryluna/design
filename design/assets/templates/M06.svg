@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="g">
+      <stop stop-color="#ff520c" />
+      <stop offset="1" stop-color="#700f0b" />
+    </linearGradient>
+  </defs>
+  <g id="fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect x="0" y="0" width="1920" height="1080" rx="0" fill="white" />
+  </g>
+  <g id="elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <rect x="0" y="0" width="1920" height="530" rx="0" fill="url(#g)" />
+  </g>
+  <g id="tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="960" y="310" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="140" font-weight="700">[Título]</text>
+    <text x="960" y="765" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Definição]</text>
+    <text x="960" y="877" fill="#c8140c" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Aplicação]</text>
+  </g>
+</svg>

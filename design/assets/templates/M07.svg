@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="g">
+      <stop stop-color="#ff520c" />
+      <stop offset="1" stop-color="#700f0b" />
+    </linearGradient>
+  </defs>
+  <g id="fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect x="0" y="0" width="1920" height="1080" rx="0" fill="#180405" />
+  </g>
+  <g id="elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <rect x="900" y="100" width="910" height="340" rx="24" fill="#c8140c" />
+    <rect x="110" y="490" width="650" height="480" rx="24" fill="#fab803" />
+    <rect x="805" y="490" width="530" height="480" rx="24" fill="white" />
+    <rect x="1380" y="490" width="430" height="480" rx="24" fill="#ff8c19" />
+  </g>
+  <g id="tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="505" y="300" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="102" font-weight="700">[Tema]</text>
+    <text x="1355.0" y="288.0" fill="white" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Resumo]</text>
+    <text x="435.0" y="748.0" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Item 1]</text>
+    <text x="1070.0" y="748.0" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Item 2]</text>
+    <text x="1595.0" y="748.0" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Item 3]</text>
+  </g>
+</svg>

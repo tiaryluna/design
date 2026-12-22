@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     viewBox="0 0 1920 1080" width="1920" height="1080"
+     data-carousel-format="16:9"
+     data-carousel-page="3"
+     data-carousel-total="8"
+     data-carousel-type="C"
+     data-carousel-title="Procedimento Operacional"
+     data-carousel-theme="escuro">
+  <title>C03 — Procedimento Operacional</title>
+  <defs>
+    <linearGradient id="bg-quente" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B9060E"/>
+      <stop offset="100%" stop-color="#EC410A"/>
+    </linearGradient>
+    <linearGradient id="bg-vinho" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180405"/>
+      <stop offset="100%" stop-color="#2D0A0C"/>
+    </linearGradient>
+  </defs>
+  <g id="layer-fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect width="1920" height="1080" fill="url(#bg-vinho)"/>
+    <g opacity="0.80" data-carousel-role="art-continuity">
+      <path d="M 1630 1080 L 1685 1066 L 1750 1052 L 1828 1034 L 1920 1012 L 1920 1080 Z" fill="#FF6200"/>
+      <path d="M 1690 1080 L 1764 1062 L 1844 1046 L 1920 1028 L 1920 1080 Z" fill="#C8140C"/>
+    </g>
+  </g>
+  <g id="layer-elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <g data-carousel-role="pagination" data-x="96" data-y="64" data-page="03/08">
+      <rect x="96" y="64" width="112" height="44" rx="22" fill="#C8140C"/>
+    </g>
+    <g data-carousel-role="progress" data-x="1482" data-x-end="1824" data-y="82" data-mode="segmented" data-page="3" data-total="8">
+      <rect x="1482" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1526" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="1570" y="82" width="34" height="8" rx="4" fill="#FAB803" fill-opacity="1"/>
+      <rect x="1614" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.24"/>
+      <rect x="1658" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.24"/>
+      <rect x="1702" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.24"/>
+      <rect x="1746" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.24"/>
+      <rect x="1790" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.24"/>
+    </g>
+    <line x1="256" y1="360" x2="1664" y2="360" stroke="#FAB803" stroke-width="5" stroke-dasharray="10 10"/>
+    <circle cx="256" cy="360" r="44" fill="#C8140C"/>
+    <circle cx="725" cy="360" r="44" fill="#C8140C"/>
+    <circle cx="1194" cy="360" r="44" fill="#C8140C"/>
+    <circle cx="1664" cy="360" r="44" fill="#FAB803"/>
+    <path d="M 1760.0 206.0 Q 1764.0 220.0 1778.0 224.0 Q 1764.0 228.0 1760.0 242.0 Q 1756.0 228.0 1742.0 224.0 Q 1756.0 220.0 1760.0 206.0 Z" fill="none" stroke="#FAB803" stroke-width="2.6" stroke-linejoin="round" stroke-opacity="0.85"/>
+  </g>
+  <g id="layer-tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="152" y="94" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="27" fill="#FFFFFF" letter-spacing="1.4" data-carousel-role="page-number">03/08</text>
+    <text x="228" y="94" font-family="Roboto" font-weight="700" font-size="22" fill="#FAB803" letter-spacing="2.0" data-carousel-role="section-label">PROCEDIMENTO • PASSO A PASSO</text>
+    <text x="96" y="198" font-family="Barlow Condensed" font-weight="700" font-size="94" fill="#FFFFFF">[TÍTULO DO PROCEDIMENTO]</text>
+    <text x="256" y="372" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="38" fill="#FFFFFF">01</text>
+    <text x="725" y="372" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="38" fill="#FFFFFF">02</text>
+    <text x="1194" y="372" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="38" fill="#FFFFFF">03</text>
+    <text x="1664" y="372" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="38" fill="#180405">04</text>
+    <text x="96" y="540" font-family="Roboto" font-weight="400" font-size="28" fill="#F4E8DC">[Passos objetivos sem redundância textual]</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="g">
+      <stop stop-color="#ff520c" />
+      <stop offset="1" stop-color="#700f0b" />
+    </linearGradient>
+  </defs>
+  <g id="fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect x="0" y="0" width="1920" height="1080" rx="0" fill="white" />
+  </g>
+  <g id="elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <rect x="327" y="474" width="186" height="186" rx="93" fill="#c8140c" />
+    <rect x="867" y="474" width="186" height="186" rx="93" fill="#c8140c" />
+    <rect x="1407" y="474" width="186" height="186" rx="93" fill="#c8140c" />
+  </g>
+  <g id="tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="960" y="200" fill="#180405" text-anchor="middle" font-family="Barlow Condensed" font-size="112" font-weight="700">[Conceito]</text>
+    <text x="960" y="340" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Definição]</text>
+    <text x="420" y="600" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="94" font-weight="700">1</text>
+    <text x="420" y="788" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Etapa]</text>
+    <text x="420" y="886" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="42" font-weight="400">[Explicação]</text>
+    <text x="960" y="600" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="94" font-weight="700">2</text>
+    <text x="960" y="788" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Etapa]</text>
+    <text x="960" y="886" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="42" font-weight="400">[Explicação]</text>
+    <text x="1500" y="600" fill="white" text-anchor="middle" font-family="Barlow Condensed" font-size="94" font-weight="700">3</text>
+    <text x="1500" y="788" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="54" font-weight="400">[Etapa]</text>
+    <text x="1500" y="886" fill="#180405" text-anchor="middle" font-family="Roboto" font-size="42" font-weight="400">[Explicação]</text>
+  </g>
+</svg>

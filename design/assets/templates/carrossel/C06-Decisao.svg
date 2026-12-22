@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     viewBox="0 0 1920 1080" width="1920" height="1080"
+     data-carousel-format="16:9"
+     data-carousel-page="6"
+     data-carousel-total="8"
+     data-carousel-type="F"
+     data-carousel-title="Tomada de Decisão"
+     data-carousel-theme="claro">
+  <title>C06 — Tomada de Decisão</title>
+  <defs>
+    <linearGradient id="bg-quente" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B9060E"/>
+      <stop offset="100%" stop-color="#EC410A"/>
+    </linearGradient>
+    <linearGradient id="bg-vinho" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180405"/>
+      <stop offset="100%" stop-color="#2D0A0C"/>
+    </linearGradient>
+  </defs>
+  <g id="layer-fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect width="1920" height="1080" fill="#FBF2DF"/>
+  </g>
+  <g id="layer-elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <g data-carousel-role="pagination" data-x="96" data-y="64" data-page="06/08">
+      <rect x="96" y="64" width="112" height="44" rx="22" fill="#180405"/>
+    </g>
+    <g data-carousel-role="progress" data-x="1482" data-x-end="1824" data-y="82" data-mode="segmented" data-page="6" data-total="8">
+      <rect x="1482" y="82" width="34" height="8" rx="4" fill="#180405" fill-opacity="0.55"/>
+      <rect x="1526" y="82" width="34" height="8" rx="4" fill="#180405" fill-opacity="0.55"/>
+      <rect x="1570" y="82" width="34" height="8" rx="4" fill="#180405" fill-opacity="0.55"/>
+      <rect x="1614" y="82" width="34" height="8" rx="4" fill="#180405" fill-opacity="0.55"/>
+      <rect x="1658" y="82" width="34" height="8" rx="4" fill="#180405" fill-opacity="0.55"/>
+      <rect x="1702" y="82" width="34" height="8" rx="4" fill="#D21010" fill-opacity="1"/>
+      <rect x="1746" y="82" width="34" height="8" rx="4" fill="#180405" fill-opacity="0.20"/>
+      <rect x="1790" y="82" width="34" height="8" rx="4" fill="#180405" fill-opacity="0.20"/>
+    </g>
+    <rect x="96" y="268" width="1728" height="148" rx="22" fill="#180405"/>
+    <rect x="96" y="484" width="836" height="492" rx="24" fill="#FFFFFF" stroke="#180405" stroke-width="3.5"/>
+    <rect x="988" y="484" width="836" height="492" rx="24" fill="#FAB803"/>
+  </g>
+  <g id="layer-tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="152" y="94" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="27" fill="#FAB803" letter-spacing="1.4" data-carousel-role="page-number">06/08</text>
+    <text x="228" y="94" font-family="Roboto" font-weight="700" font-size="22" fill="#9E0B09" letter-spacing="2.0" data-carousel-role="section-label">DECISÃO • CAMINHOS</text>
+    <text x="96" y="198" font-family="Barlow Condensed" font-weight="700" font-size="94" fill="#180405">[TÍTULO DA DECISÃO OPERACIONAL]</text>
+    <text x="140" y="356" font-family="Roboto" font-weight="700" font-size="34" fill="#FAB803">[Pergunta orientadora ou condição decisiva]</text>
+    <text x="140" y="564" font-family="Barlow Condensed" font-weight="700" font-size="48" fill="#B50C0A">[CAMINHO 1 — REGRA PADRÃO]</text>
+    <text x="1032" y="564" font-family="Barlow Condensed" font-weight="700" font-size="48" fill="#180405">[CAMINHO 2 — EXCEÇÃO]</text>
+  </g>
+</svg>

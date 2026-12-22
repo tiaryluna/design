@@ -1,0 +1,157 @@
+{
+  "version": "1.2.0",
+  "updated_at": "2026-12-17",
+  "governance": "Utilizar exclusivamente marcas oficiais verificadas. Nunca gerar logotipos institucionais com IA. Sempre inspecionar visualmente novos ícones obtidos via scripts/tratar_imagem.py fetch-app-icon antes de registrá-los aqui.",
+  "brands": [
+    {
+      "id": "banco-do-brasil",
+      "name": "Banco do Brasil",
+      "category": "banco",
+      "file": "bancos/banco-do-brasil.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — BB: Banco, Cartão, Crédito (Banco do Brasil)",
+      "verified_at": "2026-12-17",
+      "notes": "Recorte de 6,5% nas bordas aplicado para remover brilho externo do ícone iOS."
+    },
+    {
+      "id": "banrisul",
+      "name": "Banrisul",
+      "category": "banco",
+      "file": "bancos/banrisul.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Banrisul (Banrisul)",
+      "verified_at": "2026-12-17",
+      "notes": "Fundo azul-marinho escuro: usar contorno fino claro (stroke-opacity 0.22) sobre fundos escuros."
+    },
+    {
+      "id": "caixa",
+      "name": "Caixa Econômica Federal",
+      "category": "banco",
+      "file": "bancos/caixa.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Novo App CAIXA (Caixa Econômica Federal)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial azul com símbolo X laranja/branco."
+    },
+    {
+      "id": "banco-mercantil",
+      "name": "Banco Mercantil",
+      "category": "banco",
+      "file": "bancos/banco-mercantil.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Banco Mercantil (Mercantil do Brasil)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial azul com símbolo M+ branco."
+    },
+    {
+      "id": "santander",
+      "name": "Santander",
+      "category": "banco",
+      "file": "bancos/santander.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Banco Santander Brasil (Banco Santander (Brasil) S.A.)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial Santander Brasil (vermelho com chama branca)."
+    },
+    {
+      "id": "bradesco",
+      "name": "Bradesco",
+      "category": "banco",
+      "file": "bancos/bradesco.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Banco Bradesco (BANCO BRADESCO S.A.)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial carmesim com símbolo branco."
+    },
+    {
+      "id": "itau",
+      "name": "Itaú",
+      "category": "banco",
+      "file": "bancos/itau.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Banco Itaú: Conta, Cartão e + (Itaú Unibanco S.A.)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial laranja com bloco azul-marinho e marca itaú."
+    },
+    {
+      "id": "sicoob",
+      "name": "Sicoob",
+      "category": "banco",
+      "file": "bancos/sicoob.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Sicoob: Conta, Cartão, Crédito (Sicoob)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial verde-petróleo com triângulo Sicoob."
+    },
+    {
+      "id": "inter",
+      "name": "Inter",
+      "category": "banco",
+      "file": "bancos/inter.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Inter: Conta, Cartão e Pix (Banco Inter)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial laranja com símbolo radial branco."
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "category": "streaming",
+      "file": "streamings/netflix.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Netflix (Netflix, Inc.)",
+      "verified_at": "2026-12-17",
+      "notes": "Recorte de 6,5% nas bordas aplicado para remover brilho externo do ícone iOS. Fundo preto: usar contorno fino claro (stroke-opacity 0.22) sobre fundos escuros."
+    },
+    {
+      "id": "globoplay",
+      "name": "Globoplay",
+      "category": "streaming",
+      "file": "streamings/globoplay.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Globoplay: séries, novelas e + (GLOBO COM. E PART. S/A)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial com gradiente quente vermelho/laranja e símbolo play branco."
+    },
+    {
+      "id": "hbo-max",
+      "name": "HBO Max",
+      "category": "streaming",
+      "file": "streamings/hbo-max.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — HBO Max: programas e filmes (WarnerMedia Global Digital Services, LLC)",
+      "verified_at": "2026-12-17",
+      "notes": "Recorte de 6,5% nas bordas aplicado para remover brilho externo do ícone iOS. Fundo grafite escuro: usar contorno fino claro (stroke-opacity 0.22) sobre fundos escuros."
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "category": "streaming",
+      "file": "streamings/disney-plus.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Disney+ (Disney)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial em gradiente azul-petróleo escuro com arco e marca Disney+ em branco."
+    },
+    {
+      "id": "prime-video",
+      "name": "Prime Video",
+      "category": "streaming",
+      "file": "streamings/prime-video.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Amazon Prime Video (AMZN Mobile LLC)",
+      "verified_at": "2026-12-17",
+      "notes": "Ícone oficial azul vibrante com marca prime e sorriso branco."
+    },
+    {
+      "id": "apple-tv-plus",
+      "name": "Apple TV+",
+      "category": "streaming",
+      "file": "streamings/apple-tv.png",
+      "dimensions": [192, 192],
+      "source": "App Store Brasil — Apple TV (Apple)",
+      "verified_at": "2026-12-17",
+      "notes": "Recorte de 6,5% nas bordas aplicado para remover brilho externo do ícone iOS. Fundo grafite escuro: usar contorno fino claro (stroke-opacity 0.22) sobre fundos escuros."
+    }
+  ]
+}

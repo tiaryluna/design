@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     viewBox="0 0 1920 1080" width="1920" height="1080"
+     data-carousel-format="16:9"
+     data-carousel-page="4"
+     data-carousel-total="8"
+     data-carousel-type="D"
+     data-carousel-title="Demonstração de Sistema"
+     data-carousel-theme="quente-claro">
+  <title>C04 — Demonstração de Sistema</title>
+  <defs>
+    <linearGradient id="bg-quente" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B9060E"/>
+      <stop offset="100%" stop-color="#EC410A"/>
+    </linearGradient>
+    <linearGradient id="bg-vinho" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180405"/>
+      <stop offset="100%" stop-color="#2D0A0C"/>
+    </linearGradient>
+  </defs>
+  <g id="layer-fundo" inkscape:groupmode="layer" inkscape:label="Fundo">
+    <rect width="1920" height="1080" fill="#FBF2DF"/>
+    <rect width="1920" height="248" fill="url(#bg-quente)"/>
+  </g>
+  <g id="layer-elementos" inkscape:groupmode="layer" inkscape:label="Elementos">
+    <g data-carousel-role="pagination" data-x="96" data-y="64" data-page="04/08">
+      <rect x="96" y="64" width="112" height="44" rx="22" fill="#180405"/>
+    </g>
+    <g data-carousel-role="progress" data-x="1482" data-x-end="1824" data-y="82" data-mode="segmented" data-page="4" data-total="8">
+      <rect x="1482" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.85"/>
+      <rect x="1526" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.85"/>
+      <rect x="1570" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.85"/>
+      <rect x="1614" y="82" width="34" height="8" rx="4" fill="#FAB803" fill-opacity="1"/>
+      <rect x="1658" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.28"/>
+      <rect x="1702" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.28"/>
+      <rect x="1746" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.28"/>
+      <rect x="1790" y="82" width="34" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.28"/>
+    </g>
+    <rect x="1224" y="296" width="7" height="196" rx="3.5" fill="#C8140C"/>
+    <rect x="1224" y="544" width="600" height="162" rx="22" fill="#FAB803"/>
+    <rect x="1224" y="730" width="600" height="162" rx="22" fill="#180405"/>
+  </g>
+  <g id="layer-print-sistema" inkscape:groupmode="layer" inkscape:label="Espaco_Print_Solar" data-carousel-role="screenshot-slot" data-slot-width="1036" data-slot-height="594">
+    <defs>
+      <clipPath id="clip-print-96-292-1084">
+        <rect x="96" y="292" width="1084" height="696" rx="24"/>
+      </clipPath>
+    </defs>
+    <rect x="104" y="300" width="1084" height="696" rx="24" fill="#180405" fill-opacity="0.92"/>
+    <rect x="96" y="292" width="1084" height="696" rx="24" fill="#FFFFFF" stroke="#180405" stroke-width="3" stroke-opacity="1"/>
+    <g clip-path="url(#clip-print-96-292-1084)">
+      <rect x="96" y="292" width="1084" height="54" fill="#180405"/>
+      <circle cx="126" cy="319" r="6.5" fill="#E03124"/>
+      <circle cx="148" cy="319" r="6.5" fill="#FAB803"/>
+      <circle cx="170" cy="319" r="6.5" fill="#47B881"/>
+      <text x="196" y="326" font-family="Roboto" font-weight="700" font-size="20" fill="#FFF4E3" letter-spacing="1.0">SISTEMA • PRINT DE TELA</text>
+      <text x="1154" y="326" text-anchor="end" font-family="Roboto" font-weight="400" font-size="20" fill="#FAB803">1036 × 594 px</text>
+    </g>
+    <rect x="120" y="370" width="1036" height="594" rx="16" fill="#F9F3EA" stroke="#C4A88B" stroke-width="3" stroke-dasharray="14 10"/>
+    <path d="M 134 410 L 134 384 L 160 384" fill="none" stroke="#C8140C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 1116 384 L 1142 384 L 1142 410" fill="none" stroke="#C8140C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 134 924 L 134 950 L 160 950" fill="none" stroke="#C8140C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 1116 950 L 1142 950 L 1142 924" fill="none" stroke="#C8140C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(592, 569)">
+      <rect x="6" y="10" width="80" height="56" rx="10" fill="none" stroke="#C8140C" stroke-width="4.5"/>
+      <line x1="6" y1="26" x2="86" y2="26" stroke="#C8140C" stroke-width="3.5"/>
+      <circle cx="19" cy="18" r="2.5" fill="#C8140C"/>
+      <circle cx="29" cy="18" r="2.5" fill="#C8140C"/>
+      <path d="M 22 56 L 38 40 L 50 50 L 60 42 L 72 56" fill="none" stroke="#C8140C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="66" cy="35" r="4" fill="#FAB803"/>
+      <line x1="34" y1="76" x2="58" y2="76" stroke="#C8140C" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="46" y1="66" x2="46" y2="76" stroke="#C8140C" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <text x="638" y="693" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="38" fill="#2C1212" letter-spacing="0.4">ESPAÇO RESERVADO PARA PRINT DO SISTEMA</text>
+    <text x="638" y="733" text-anchor="middle" font-family="Roboto" font-weight="400" font-size="24" fill="#5B3D38">Insira aqui a captura oficial do sistema</text>
+    <text x="638" y="765" text-anchor="middle" font-family="Roboto" font-weight="700" font-size="24" fill="#C8140C">Destaque os campos relevantes</text>
+  </g>
+  <g id="layer-tipografia" inkscape:groupmode="layer" inkscape:label="Tipografia">
+    <text x="152" y="94" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="27" fill="#FAB803" letter-spacing="1.4" data-carousel-role="page-number">04/08</text>
+    <text x="228" y="94" font-family="Roboto" font-weight="700" font-size="22" fill="#FFFFFF" letter-spacing="2.0" data-carousel-role="section-label">SISTEMA • DEMONSTRAÇÃO</text>
+    <text x="96" y="198" font-family="Barlow Condensed" font-weight="700" font-size="94" fill="#FFFFFF">[TÍTULO DA DEMONSTRAÇÃO DE SISTEMA]</text>
+    <text x="1252" y="370" font-family="Roboto" font-weight="400" font-size="28" fill="#180405">[Orientação complementar da tela]</text>
+    <text x="1260" y="636" font-family="Barlow Condensed" font-weight="700" font-size="40" fill="#180405">[CAMPO 1 A CONFERIR]</text>
+    <text x="1260" y="822" font-family="Barlow Condensed" font-weight="700" font-size="40" fill="#FAB803">[CAMPO 2 A CONFERIR]</text>
+  </g>
+</svg>

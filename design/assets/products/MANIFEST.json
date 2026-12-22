@@ -1,0 +1,17 @@
+{
+  "version": "1.2.0",
+  "updated_at": "2026-12-17",
+  "governance": "Equipamentos físicos devem usar exclusivamente fotografias reais verificadas da variante correta. Nunca inventar hardware com geração de imagem. Quando faltar foto oficial ou a resolução for insuficiente para ampliação, sinalizar apenas na prova interna.",
+  "products": [
+    {
+      "id": "claro-tv-soundbox",
+      "name": "Claro tv+ Soundbox",
+      "repository_path": "assets/products/Soundbox.webp",
+      "dimensions": [500, 358],
+      "has_alpha": true,
+      "max_recommended_display_px": 520,
+      "verified_at": "2026-12-17",
+      "notes": "Recorte transparente autêntico do equipamento + controle remoto. Resolução reduzida (500x358 px): evitar ampliações acima de 1,3x; solicitar foto em alta resolução para peças com produto em tela cheia."
+    }
+  ]
+}
